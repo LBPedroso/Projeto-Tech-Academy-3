@@ -1,0 +1,15 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a4a4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2c2c2c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad3)"/>
+  <rect x="50" y="40" width="300" height="20" fill="#005f99" rx="10"/>
+  <rect x="50" y="80" width="200" height="60" fill="rgba(255,255,255,0.1)" rx="5"/>
+  <rect x="270" y="80" width="80" height="60" fill="rgba(255,165,0,0.3)" rx="5"/>
+  <rect x="50" y="160" width="300" height="80" fill="rgba(255,255,255,0.1)" rx="5"/>
+  <text x="200" y="180" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle">Site Corporativo</text>
+  <text x="200" y="200" font-family="Arial, sans-serif" font-size="14" fill="#ffa500" text-anchor="middle">Empresa de Tecnologia</text>
+</svg>
